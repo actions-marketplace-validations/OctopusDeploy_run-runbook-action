@@ -1,5 +1,29 @@
 # Changelog
 
+## [4.0.3](https://github.com/OctopusDeploy/run-runbook-action/compare/v4.0.2...v4.0.3) (2026-07-22)
+
+
+### Bug Fixes
+
+* **deps:** bump @octopusdeploy/api-client to 3.11.5 ([#591](https://github.com/OctopusDeploy/run-runbook-action/issues/591)) ([076908b](https://github.com/OctopusDeploy/run-runbook-action/commit/076908b56f804223c44823b1368297c9ae599aba))
+* **deps:** bump @octopusdeploy/api-client to 3.11.6 ([#597](https://github.com/OctopusDeploy/run-runbook-action/issues/597)) ([e203275](https://github.com/OctopusDeploy/run-runbook-action/commit/e203275da71e4374748912c0f7a31d72dbcf6523))
+* **deps:** update js-yaml to resolve DoS advisory ([#596](https://github.com/OctopusDeploy/run-runbook-action/issues/596)) ([967b8c1](https://github.com/OctopusDeploy/run-runbook-action/commit/967b8c1f72103c3b923b5db774718b158a741a2c))
+
+## [4.0.2](https://github.com/OctopusDeploy/run-runbook-action/compare/v4.0.1...v4.0.2) (2026-06-08)
+
+
+### Bug Fixes
+
+* update axios to v1.17.0 ([#578](https://github.com/OctopusDeploy/run-runbook-action/issues/578)) ([2a1bbcf](https://github.com/OctopusDeploy/run-runbook-action/commit/2a1bbcf30661e3449921bd4def0d46cc204256b3))
+
+## [4.0.1](https://github.com/OctopusDeploy/run-runbook-action/compare/v4.0.0...v4.0.1) (2026-04-23)
+
+
+### Bug Fixes
+
+* **deps:** Resolve dependency security alerts ([#562](https://github.com/OctopusDeploy/run-runbook-action/issues/562)) ([e35a423](https://github.com/OctopusDeploy/run-runbook-action/commit/e35a4239c6e0bc1b038ab75ae7e3ec78a420cfd0))
+* **deps:** Update core/actions to v3 ([#559](https://github.com/OctopusDeploy/run-runbook-action/issues/559)) ([18942b6](https://github.com/OctopusDeploy/run-runbook-action/commit/18942b6dfaf0d7410a24c7882ffcff46007a1f67))
+
 ## [4.0.0](https://github.com/OctopusDeploy/run-runbook-action/compare/v3.3.1...v4.0.0) (2025-12-10)
 
 
