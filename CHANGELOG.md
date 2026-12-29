@@ -1,5 +1,50 @@
 # Changelog
 
+## [4.0.9](https://github.com/OctopusDeploy/run-runbook-action/compare/v4.0.8...v4.0.9) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** resolve npm audit advisories ([#645](https://github.com/OctopusDeploy/run-runbook-action/issues/645)) ([c0a0d8d](https://github.com/OctopusDeploy/run-runbook-action/commit/c0a0d8d36bb4b03224a48d525ff0769d3805834f))
+
+## [4.0.8](https://github.com/OctopusDeploy/run-runbook-action/compare/v4.0.7...v4.0.8) (2026-10-29)
+
+
+### Bug Fixes
+
+* **deps:** bump undici from 6.29.0 to 6.29.1 ([6f78181](https://github.com/OctopusDeploy/run-runbook-action/commit/6f781819d339415a382b40d050903a16e3458683))
+
+## [4.0.7](https://github.com/OctopusDeploy/run-runbook-action/compare/v4.0.6...v4.0.7) (2026-10-20)
+
+
+### Bug Fixes
+
+* **deps:** resolve npm audit advisories ([#623](https://github.com/OctopusDeploy/run-runbook-action/issues/623)) ([03d9e3a](https://github.com/OctopusDeploy/run-runbook-action/commit/03d9e3af929f2b27d7993f650d89f5aa313f8d0a))
+
+## [4.0.6](https://github.com/OctopusDeploy/run-runbook-action/compare/v4.0.5...v4.0.6) (2026-10-05)
+
+
+### Bug Fixes
+
+* **deps:** resolve npm audit advisories ([#618](https://github.com/OctopusDeploy/run-runbook-action/issues/618)) ([c777955](https://github.com/OctopusDeploy/run-runbook-action/commit/c7779551bb035821a650e771a1925962cdf3b9f8))
+
+## [4.0.5](https://github.com/OctopusDeploy/run-runbook-action/compare/v4.0.4...v4.0.5) (2026-09-21)
+
+
+### Bug Fixes
+
+* **deps:** resolve npm audit advisories ([#612](https://github.com/OctopusDeploy/run-runbook-action/issues/612)) ([ea410df](https://github.com/OctopusDeploy/run-runbook-action/commit/ea410dfe7987edc1a97b0e60b6ad4acddfca58d0))
+
+## [4.0.4](https://github.com/OctopusDeploy/run-runbook-action/compare/v4.0.3...v4.0.4) (2026-09-04)
+
+
+### Bug Fixes
+
+* **deps:** bump brace-expansion override to resolve DoS bypass ([#605](https://github.com/OctopusDeploy/run-runbook-action/issues/605)) ([be8114a](https://github.com/OctopusDeploy/run-runbook-action/commit/be8114a271884888fdbcaead090978d22cd69c63))
+* **deps:** bump brace-expansion to resolve DoS advisory ([#599](https://github.com/OctopusDeploy/run-runbook-action/issues/599)) ([24c7dab](https://github.com/OctopusDeploy/run-runbook-action/commit/24c7daba171e02d8e6411556e4ec0b4947fa3d58))
+* **deps:** resolve new brace-expansion and js-yaml advisories ([#603](https://github.com/OctopusDeploy/run-runbook-action/issues/603)) ([a7abcd1](https://github.com/OctopusDeploy/run-runbook-action/commit/a7abcd188ab03fad5cbd0a21cbcaff037a0121bc))
+* **deps:** resolve remaining npm audit advisories ([#601](https://github.com/OctopusDeploy/run-runbook-action/issues/601)) ([e6a6b9b](https://github.com/OctopusDeploy/run-runbook-action/commit/e6a6b9b7bb07caf5f5e92977bbeded4cba15a46e))
+
 ## [4.0.3](https://github.com/OctopusDeploy/run-runbook-action/compare/v4.0.2...v4.0.3) (2026-07-22)
 
 
